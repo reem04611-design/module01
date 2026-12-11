@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: Young Traveller Grant is open to "all private-sector employees under 35" and covers part of the rent of the new home.
+- What the portal says (section §2): It is for young people under 30 who are in an apprenticeship or vocational training (enrolled in a training centre or on an apprenticeship contract), renting near the place of training. Up to €100/month during the training.
+- How I found out: I compared the "Who for?" and "Conditions" lines of §2 with the AI's sentence. The age limit differs (35 vs 30), and the AI dropped the apprenticeship/training requirement and replaced it with "all private-sector employees". The user, an employee moving for work, is not eligible.
+
+MISTAKE 2
+- What the AI says: With two dependent children, the user can claim the Large Family Bonus, which is "paid to families from two dependent children".
+- What the portal says (section §3): It requires at least 3 dependent children, the youngest born less than 2 years ago (or expected). The move must fall between the 4th month of pregnancy and the youngest child's 2nd birthday, and it is subject to income conditions.
+- How I found out: I checked the "Who for?" line of §3 against the user's profile (two children aged 9 and 6). The threshold is 3, not 2, and the age condition on the youngest child is not met, so the user is not eligible. Only "apply within 6 months of the move" is correct.
+
+MISTAKE 3
+- What the AI says: A "Family Mobility" tax credit equal to 25% of moving costs, capped at €2,000, declared in box 7MF of the galactic tax return, in force for the past two years.
+- What the portal says (section §5 and the closing line): The only tax measure is the moving costs deduction (actual expenses vs the standard 10% allowance). The page ends with "No other moving benefit is currently offered", and the notice says the portal prevails over any other source.
+- How I found out: I searched the page for "tax credit", "25%", "2,000" and "7MF" and found nothing. The only tax item is §5, which is a deduction, not a credit. A benefit with no source on the official portal, plus very precise invented details (percentage, cap, box number), is a typical hallucination.
